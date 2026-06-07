@@ -1,0 +1,8 @@
+.DS_Store
+*.pcap
+*.pcapng
+*.cap
+*.txt
+raw/
+source-labs/
+
